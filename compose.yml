@@ -3,7 +3,8 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "11"
+    VERSION: "10"
+    DISK_SIZE: "128G"
     devices:
       - /dev/kvm
       - /dev/net/tun
